@@ -1,0 +1,1 @@
+const themeButton = document.querySelector("#theme-toggle");
