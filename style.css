@@ -154,8 +154,10 @@ nav a {
   max-width: 440px;
   height: auto;
   display: block;
+  width: 300px;
+  height: 300px;
 }
-.light-mode .home-img img{
+.light-mode .home-img img {
   border-radius: 50%;
 }
 
@@ -211,7 +213,6 @@ nav a {
 }
 .light-mode .typing-text span::after {
   background-color: #ffffff;
-
 }
 
 @keyframes cursor {
@@ -322,7 +323,7 @@ nav a {
     transform 0.2s ease;
   margin-bottom: 20px;
 }
-.light-mode .btn{
+.light-mode .btn {
   background-color: red;
 }
 
@@ -504,7 +505,6 @@ nav a {
   border: 1px solid #292929;
 }
 
-
 .project-card:hover {
   transform: translateY(-10px);
   border-color: red;
@@ -530,7 +530,6 @@ nav a {
 }
 .light-mode .project-info p {
   color: #000000;
-
 }
 
 .project-info span {
@@ -540,9 +539,7 @@ nav a {
   margin: 20px 0;
 }
 .light-mode .project-info span {
-
   color: #fc0303;
-
 }
 
 .project-btn {
@@ -655,7 +652,6 @@ nav a {
 .light-mode .journey-card {
   background: #b8b8b8;
   border: 1px solid #292929;
-
 }
 
 .journey-card:hover {
@@ -882,14 +878,15 @@ body::-webkit-scrollbar {
   }
 }
 @keyframes bounce {
-    0%, 100% {
-        transform: translateY(0);
-    }
-    50% {
-        transform: translateY(-10px);
-    }
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
 }
-.btn-scrl{
+.btn-scrl {
   height: 60px;
   width: 60px;
   font-weight: 800;
@@ -901,12 +898,12 @@ body::-webkit-scrollbar {
   color: white;
   animation: bounce 1.5s infinite;
 }
-.scrolled .btn-scrl{
+.scrolled .btn-scrl {
   display: flex;
   align-items: center;
   cursor: pointer;
 }
-.light-mode .btn-scrl{
+.light-mode .btn-scrl {
   background-color: #aaa;
   color: black;
 }
