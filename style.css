@@ -881,6 +881,14 @@ body::-webkit-scrollbar {
     padding: 22px;
   }
 }
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
 .btn-scrl{
   height: 60px;
   width: 60px;
@@ -891,6 +899,7 @@ body::-webkit-scrollbar {
   right: 25px;
   display: none;
   color: white;
+  animation: bounce 1.5s infinite;
 }
 .scrolled .btn-scrl{
   display: flex;
