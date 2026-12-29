@@ -18,6 +18,7 @@
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
   </head>
   <body>
     <header>
@@ -32,7 +33,7 @@
 </button>
       </nav>
     </header>
-    <section class="home" id="home">
+    <section class="home" id="home"> 
       <div class="home-img">
         <img id="profile-image" src="images/dark.png" alt="pruthviraj" />
       </div>
@@ -40,7 +41,9 @@
         <h1>Hi, it's <span>Coder</span></h1>
         <h3 class="typing-text">I'm <span></span></h3>
         <p>
-         I'm a passionate web developer who loves turning creative ideas into interactive and responsive websites. I enjoy building modern web experiences using HTML, CSS, JavaScript, TypeScript, and Angular. Always learning, improving, and creating something new.
+         I'm a passionate web developer who loves turning creative ideas into interactive and responsive websites. 
+         I enjoy building modern web experiences using HTML, CSS, JavaScript, TypeScript, and Angular. Always learning, 
+         improving, and creating something new.
         </p>
         <div class="social-icons">
           <a href="https://www.linkedin.com/in/pruthviraj-sutar-7007203a2/" target="_blank"><i class="fa-brands fa-square-linkedin"></i></a>
@@ -284,12 +287,12 @@
             </div>
 
             <!-- Right Side -->
-            <div class="contact-form">
+            <div class="contact-form" >
 
                 <h2>Send Me a Message</h2>
 
                 <form action="https://formsubmit.co/pruthvirajsutar8989@gmail.com"
-                      method="POST">
+                      method="POST" id="contact-form" novalidate>
 
                     <input type="text"
                            name="name"
@@ -298,6 +301,7 @@
 
                     <input type="email"
                            name="email"
+                           id="email"
                            placeholder="Your Email"
                            required>
 
@@ -320,6 +324,7 @@
         </div>
 
     </section>
+    <button class="btn-scrl" id="back-to-top">Go To Top</button>
     <script src="script.js"></script>
   </body>
 </html>
