@@ -548,7 +548,7 @@ nav a {
 .project-btn {
   display: inline-block;
   text-decoration: none;
-  background: red;
+  background: #c00000;
   color: white;
   padding: 12px 22px;
   border-radius: 25px;
