@@ -44,3 +44,18 @@ backToTop.addEventListener("click", function(){
     behavior: "smooth"
   });
 });
+// navabr mobile responsive
+const menuToggle = document.querySelector("#menu-toggle");
+const navbar = document.querySelector("#navbar");
+
+
+menuToggle.addEventListener("click", function () {
+    navbar.classList.toggle("active");
+
+    if (navbar.classList.contains("active")) {
+      menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    } else {
+      menuToggle.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+    }
+});
+
